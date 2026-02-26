@@ -26,10 +26,10 @@ interface NavItem {
 const navItems: NavItem[] = [
   { href: "/admin/dashboard", label: "Dashboard", icon: IconLayoutDashboard },
   { href: "/admin/Alerts", label: "Alerts", icon: IconBell },
-  { href: "/admin/all-users", label: "All Users", icon: IconUsers },
-  { href: "/admin/LostFound", label: "Lost & Found", icon: IconClipboardList },
-  { href: "/admin/resource-management", label: "Resources", icon: IconBook },
-  { href: "/admin/verify-clubs", label: "Verify Clubs", icon: IconChecklist },
+  { href: "/admin/all-staffs", label: "All Staffs", icon: IconUsers },
+  // { href: "/admin/LostFound", label: "Lost & Found", icon: IconClipboardList },
+  // { href: "/admin/resource-management", label: "Resources", icon: IconBook },
+  { href: "/admin/notify", label: "Notify", icon: IconChecklist },
   { href: "/admin/feedback", label: "Feedback", icon: IconMessage },
   { href: "/admin/profile", label: "Profile", icon: IconUser },
 ];
